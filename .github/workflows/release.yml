@@ -233,7 +233,7 @@ jobs:
 
       # v3.0.2, pinned to immutable reviewed code.
       # Check for updates: https://github.com/softprops/action-gh-release/releases
-      - uses: softprops/action-gh-release@88b783939ccdbabad21b9a37510aed7fad5f2e60 # v3.0.5
+      - uses: softprops/action-gh-release@b8fc24e13ab96efed5a0dd7ec0e96411a26065e3 # v3.1.0
         with:
           name: lci-codegraph ${{ github.ref_name }}
           body_path: ${{ steps.notes.outputs.notes_file }}
